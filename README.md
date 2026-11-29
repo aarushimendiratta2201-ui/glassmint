@@ -1,4 +1,4 @@
-#glassmint
+# glassmint
 
 **A calm budgeting app for students.** Glassmint turns a semester's worth of money into one simple answer: *how much can I safely spend today?* It warns you before you overspend and suggests how to fix it.
 
